@@ -1,0 +1,43 @@
+{
+  "4madf0dcdz": {
+    "name": "Apartamento tipo condominio de 1 habitación en Manzanero",
+    "price": "₱ 20,000 / mes",
+    "description": "❌ NO MASCOTAS ❌\n1 habitación\n1 baño\n",
+    "photos": [
+      "ui/screens/Web/Landimu/pictures/condo 1 bedroom.png",
+      "ui/screens/Web/Landimu/pictures/condo 1 living room.png",
+      "ui/screens/Web/Landimu/pictures/condo 1 toilet.png"
+    ],
+    "recommended": [
+      "fc5pct6nmnm",
+      "jl175x4k2sl"
+    ]
+  },
+  "fc5pct6nmnm": {
+    "name": "Espectacular condominio de 1 habitación en Valino Global City (VGC)",
+    "price": "₱ 60,000 / mes",
+    "description": "La escapada perfecta te espera aquí en The Enclave, VGC.\n¡Escríbenos ahora para más detalles!",
+    "photos": [
+      "ui/screens/Web/Landimu/pictures/condo 2 balcony.png",
+      "ui/screens/Web/Landimu/pictures/condo 2 dining.png",
+      "ui/screens/Web/Landimu/pictures/condo 2 living room.png"
+    ],
+    "recommended": [
+      "jl175x4k2sl",
+      "4madf0dcdz"
+    ]
+  },
+  "jl175x4k2sl": {
+    "name": "[NEW][RUSH] Condominio @ Bonifacio",
+    "price": "₱ 10 / mes",
+    "description": "ESCRÍBEME PARA DETALLES MENSUALES 💰\nEL MENSAJE DIRECTO ES LA CLAVE 🔑🔑",
+    "photos": [
+      "ui/screens/Web/Landimu/pictures/condo 3 dining.png",
+      "ui/screens/Web/Landimu/pictures/condo 3 living.png"
+    ],
+    "recommended": [
+      "4madf0dcdz",
+      "fc5pct6nmnm"
+    ]
+  }
+}

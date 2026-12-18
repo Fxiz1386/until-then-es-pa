@@ -1,0 +1,119 @@
+{
+  "profiles": {
+    "justine": {
+      "name": "Justine",
+      "age": 21,
+      "bio": "BQ: un compa de conciertos para hacer mosh",
+      "description": "[b]Un pro y un contra de salir conmigo:[/b]\nPro: te tomaré buenas fotos.\nContra: mi gusto musical siempre será mejor que el tuyo.\n\n[b]Música que escucho:[/b] Store N’ Store, Never November, He’s Already Forty",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/justine 1.png",
+        "assets/pictures/rdvt/ch2sc1c/matchy/justine 2.png"
+      ]
+    },
+    "alexa": {
+      "name": "Alexa",
+      "age": 20,
+      "bio": "Lucharé por ti tanto como lucho por nuestros derechos.",
+      "description": "[b]Lo que más agradezco...[/b] al pueblo filipino que luchó por nuestra libertad y sigue luchando cada día.",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/alexa.png"
+      ]
+    },
+    "secret": {
+      "name": "Secreto",
+      "age": 23,
+      "bio": "tg: @avx1699",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/secret.png"
+      ]
+    },
+    "nicole": {
+      "name": "Nicole",
+      "age": 21,
+      "bio": "Si la vida es una playa, ¿para qué ser una perra?",
+      "description": "[b]¿Playa o montaña?[/b] Adivina.\n\n[b]¿Tres deseos?[/b] Sol, arena y mar.",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/nicole 1.png",
+        "assets/pictures/rdvt/ch2sc1c/matchy/nicole 2.png"
+      ]
+    },
+    "layla": {
+      "name": "Layla",
+      "age": 19,
+      "bio": "Reina del prom 2014. Mejor que tu ex.",
+      "description": "Si deslizas a la izquierda, tú te lo pierdes. Sígueme @laylababy03\n\n[b]Si tuviera una hora extra en el día...[/b] sería hater una hora más\n\n[b]Espero que...[/b] sepas que no se me invita a cenar barato!",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/layla.png"
+      ]
+    },
+    "harper": {
+      "name": "Harper",
+      "age": 19,
+      "bio": "analizo de más tus playlists",
+      "description": "[b]Nos llevaremos bien si...[/b] te gusta el chocolate con menta\n\n[b]Si tuviera un millón de dólares...[/b] abriría contigo una hamburguesería de concepto único (dos tipos con una idea loca)",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc2/matchy/harper.png"
+      ]
+    },
+    "kayeann": {
+      "name": "Kaye Ann",
+      "age": 23,
+      "bio": "solo se vive una vez",
+      "description": "[b]Espero que...[/b] te lleves bien con mis amigos!",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc2/matchy/kaye ann.png"
+      ]
+    },
+    "luna": {
+      "name": "Luna",
+      "age": 20,
+      "bio": "fútbol inglés - nunca gasté",
+      "description": "[b]Nos llevaremos bien si...[/b] odias el chocolate con menta",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc2/matchy/luna.png"
+      ]
+    },
+    "jana": {
+      "name": "Jana",
+      "age": 24,
+      "bio": "Aquí para pasarla bien, no para mucho tiempo",
+      "description": "[b]Mi superpoder es...[/b] convertir un trago en ocho 😜",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/jana 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/jana 2.png"
+      ]
+    },
+    "rain": {
+      "name": "Rain",
+      "age": 18,
+      "bio": "Busco a alguien al que no tenga que cargar en LoM 3",
+      "description": "[b]Si tuviera un millón de dólares...[/b] armaría la PC, la realidad virtual y la configuración de varias consolas más brutal que la humanidad haya visto\n\n[b]Mi obsesión actual es...[/b] la temporada 2 de Rapture",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/rain 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/rain 2.png"
+      ]
+    },
+    "sirena": {
+      "name": "Sirena",
+      "age": 20,
+      "bio": "No deslices a la derecha si no has destruido tu ego 💖",
+      "description": "[b]Nos llevaremos bien si...[/b] te conectas con la naturaleza a diario\n\n[b]Mi talento oculto es...[/b] soy campeona del hula hula",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/sirena 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/sirena 2.png"
+      ]
+    },
+    "des": {
+      "name": "Des",
+      "age": 19,
+      "liked": true,
+      "force_match": true,
+      "bio": "el pez ángel amigable de al lado",
+      "description": "[b]Nos llevaremos bien si...[/b] eres una persona confiable y responsable.\n\n[b]Espero que...[/b] seas mi compañero de equipo en la vida y el amor.",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/des 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/des 2.png"
+      ]
+    }
+  }
+}

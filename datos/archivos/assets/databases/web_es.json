@@ -1,0 +1,295 @@
+{
+  "doogle.com.ph": {
+    ".": {
+      "title": "",
+      "description": ""
+    }
+  },
+  "liamsontimes.com.ph": {
+    "2014": {
+      "11": {
+        "bangon-ekonomiya-8342": {
+          ".": {
+            "title": "La economía mundial se recupera a medida que crece la actividad empresarial, según el UC DESA",
+            "description": "La economía mundial ha comenzado a recuperarse tras el desastroso impacto de la Sentencia, según un informe publicado el lunes por el Departamento de Asuntos Económicos y Sociales de las Naciones Unidas (UC DESA), que cita indicadores de actividad empresarial tras los esfuerzos de rehabilitación de los líderes mundiales enfocados en el empleo.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/9c527f057a3cc8c3392b6418ea9081df.png"
+          }
+        },
+        "feature-liamson-food-4498": {
+          ".": {
+            "title": "[Reportaje] Resonando con los secretos mejor guardados de Liamson",
+            "description": "Conocida como la capital gastronómica de la nación, la ciudad de Liamson es famosa por ser uno de los mejores lugares del país para deleitar el paladar.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/6820d9bf733735ee8dd091b609eeda8d.png"
+          }
+        },
+        "film-star-manuel-tanga-9969": {
+          ".": {
+            "title": "La estrella de cine Manuel Sikatin se postulará a la presidencia en 2016",
+            "description": "Parece que todavía nadie se cansa de que actores de películas taquilleras gobiernen el país.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/6b6808bc7f9bf41dabd414c34b102319.png"
+          }
+        },
+        "hospitals-near-full-cap-1326": {
+          ".": {
+            "title": "Los hospitales de la NCR están cerca de su capacidad máxima por el aumento de casos de la Sentencia",
+            "description": "Más de un tercio de los hospitales de la NCR están cerca de su capacidad máxima ante el aumento de víctimas de la Sentencia que llegan desde el norte, debido a la apertura de carreteras recién reconstruidas.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/8df1b4e52561d5ab57436aa2e4459555.png"
+          }
+        },
+        "lgbtq-youth-3744": {
+          ".": {
+            "title": "Jóvenes LGBTQ+ alzan la voz contra la discriminación",
+            "description": "Esto es lo que los líderes juveniles y voluntarios de Love For All señalan en su más reciente llamado a la acción.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/95182f917598b220abf2aed220bffd0f.png"
+          }
+        },
+        "north-refuge-1226": {
+          ".": {
+            "title": "Un aumento de víctimas de la Sentencia se refugia a medida que se reconstruyen las carreteras",
+            "description": "Tras la reconstrucción de las carreteras y vías principales, las víctimas de las zonas afectadas por el terremoto de magnitud 8.2 en Makarito ahora acuden en masa a la capital en busca de atención médica y tratamiento especializado.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/81e4418dbb5f85abf9799c2b93114ddc.png"
+          }
+        },
+        "opinion-electric-cars-an-3193": {
+          ".": {
+            "title": "[Opinión] Carros eléctricos: un cambio absurdo",
+            "description": "Un estudio muestra que los vehículos eléctricos (VE), aunque excelentes en muchos aspectos, prácticamente no sirven de nada frente al calentamiento global.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/3fda37f885efd7a01b0fcc3753abbb63.png"
+          }
+        },
+        "pres-cojuangco-pangako-mamamo-1435": {
+          ".": {
+            "title": "El presidente Cojuangco promete más proyectos de vivienda y renovación",
+            "description": "El grupo de trabajo interinstitucional para la recuperación de \"La Sentencia\" prevé completar en el primer trimestre del próximo año todos los proyectos de vivienda y renovaciones destinados a los sobrevivientes, incluidas 15,000 aulas y un proyecto de renovación de un puente peatonal por valor de ₱20 millones, dijo el presidente Fernando Cojuangco durante su entrevista.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/1d7dbae9c80d736fa2ac52571dd3c6e1.png"
+          }
+        },
+        "pres-cojuangco-weh-di-nga-1432": {
+          ".": {
+            "title": "El presidente Cojuangco: La evacuación de las víctimas de la Sentencia avanza sin contratiempos",
+            "description": "La oficina presidencial publicó un comunicado sobre los esfuerzos actuales del gobierno para brindar refugio nuevo y seguro a las víctimas de la Sentencia y atender otras necesidades humanitarias.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/aefeeda41a5556246ff85fb2a5ef2172.png"
+          }
+        },
+        "santos-mango-banana-6969": {
+          ".": {
+            "title": "Santos: Híbrido de mango y banano entra en fase de pruebas en humanos",
+            "description": "El secretario de Salud, Frankie Santos IX, anunció que recientemente comenzó la primera etapa de pruebas de híbridos de mango y banano en humanos.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/1e6df771fc65945a51986c0342fafe2f.png"
+          }
+        },
+        "sec-director-venecia-2410": {
+          ".": {
+            "title": "El director de la SEC, Venecia, expone sus exigencias a los funcionarios del gobierno",
+            "description": "Incluso un año después de la abolición del BDAF, el NCI sigue exponiendo a más y más políticos y empresarios implicados en el escándalo de las partidas discrecionales del BDAF.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/14325f8cc3e62f9e7738870cff1984c1.png"
+          }
+        },
+        "senator-faces-money-dukotz-2967": {
+          ".": {
+            "title": "Senador enfrenta cargos de lavado de dinero en medio del escándalo de las partidas discrecionales",
+            "description": "La Corte Suprema ha acusado formalmente al presunto promotor de la estafa de las partidas discrecionales, el senador Alamano Mercado, y a cuatro de sus asistentes por fondos públicos obtenidos mediante un esquema de soborno y fraude bajo el BDAF.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/5684abf72bdca4fc128feded1a820b40.png"
+          }
+        },
+        "sinita-ni-chief-3874": {
+          ".": {
+            "title": "Jefe de la policía cuestiona la compra de vacunas a precio inflado",
+            "description": "El jefe de la policía, general Somara Buendia, cuestionó el jueves al secretario de Salud, el Dr. Frankie Santos, por la compra de 1 millón de kits de vacunas a ₱2,500 cada uno, frente a su valor promedio de mercado de alrededor de ₱1,000.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/25e7adad65aad171f5142280ffd77a9b.png"
+          }
+        },
+        "the-ruling-victims-at-bayanan-7311": {
+          ".": {
+            "title": "Víctimas de la Sentencia en Bayanan reprochan la tibia respuesta ante la crisis",
+            "description": "En la provincia de Bayanan, en Luzón Central, unos 120 pescadores y agricultores locales se reunieron frente a su Unidad Local de Respuesta a la Crisis para alzar la voz contra la respuesta imprudente y lenta ante la calamidad.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/8922424340c5c07b60d1409d5583a638.png"
+          }
+        }
+      },
+      "12": {
+        ".": {
+          "title": "",
+          "description": ""
+        },
+        "forever-color-1224": {
+          ".": {
+            "title": "ForeverColor lanza colección con temática navideña",
+            "description": "Esta Navidad, sepárate de los normies y mantente a la moda con la Colección Festiva de ForeverColor.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/aa74e755972bf42202b3742172198045.png"
+          }
+        },
+        "greenlife-helps-evac-5432": {
+          ".": {
+            "title": "Greenlife ayuda a los centros de evacuación a celebrar la Navidad",
+            "description": "Los centros de evacuación celebran la esperanza y el amor en tiempos difíciles con la ayuda de donaciones y voluntarios de Greenlife esta Navidad.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/75846ed2628dd6899d965785466a8592.png"
+          }
+        },
+        "kunwari-lang-yan-3220": {
+          ".": {
+            "title": "El presidente Cojuangco disfruta de una sencilla celebración navideña con su familia cercana",
+            "description": "Esta Navidad, el presidente Cojuangco se mantuvo fiel a sus raíces del período de campaña presidencial y conectó con el ciudadano común al disfrutar de una cena sencilla con su familia de mayor confianza.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/62fff65d90808141eab3657cd1452e4f.png"
+          }
+        },
+        "opinion-fake-news-3531": {
+          ".": {
+            "title": "[Opinión] El peligro de las noticias falsas",
+            "description": "Este es el poder de la desinformación. Este es el precio de la desinformación.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/75c105594d71b1d1697eae56772e3c79.png"
+          }
+        }
+      },
+      "02": {
+        "timeline-the-ruling-1201": {
+          ".": {
+            "title": "Cronología: la Sentencia en Filipinas",
+            "description": "El 12 de febrero de 2014, un fenómeno inexplicable estalló en todo el mundo cuando una multitud de desastres naturales azotó diversas partes del planeta al mismo tiempo durante 6 horas.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/768989fbd3200fb96d1a6f88c8409f73.png"
+          }
+        }
+      },
+      "08": {
+        "timeline-bdaf-scam-7938": {
+          ".": {
+            "title": "Cronología: La estafa de las partidas discrecionales del BDAF",
+            "description": "Cronología de la estafa de las partidas discrecionales del BDAF.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/9bd54a5d71e4b2bcd86ade503e03c9e5.png"
+          }
+        }
+      },
+      ".": {
+        "title": "",
+        "description": ""
+      }
+    },
+    "article": {
+      "eastern-visayas-2535": {
+        ".": {
+          "title": "Las unidades de gobierno local de Visayas Orientales aceleran sus planes de recuperación tras las inundaciones",
+          "description": "Las unidades de gobierno local están intensificando sus esfuerzos y se han asociado con organizaciones sin fines de lucro y dirigidas por voluntarios para construir pequeñas comunidades que alojen a las víctimas.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/9af59b0134d25f9cadd0cde60eba1bfd.png"
+        }
+      },
+      "vp-diosdado-2000": {
+        ".": {
+          "title": "La vicepresidenta Diosdado sobre el gasto de ₱69 mil millones del fondo de rehabilitación: Sin comentarios",
+          "description": "Al preguntársele sobre la posible divulgación de cómo se utilizaron los fondos de rehabilitación de ₱69 mil millones en un supuesto período de una semana, Diosdado respondió: “Sin comentarios”.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/edd66c24d426e2928daf30fed585fe05.png"
+        }
+      },
+      "vp-diosdado-2001": {
+        ".": {
+          "title": "La vicepresidenta Diosdado sobre la escasez de atención médica en Luzón Central: Sin comentarios",
+          "description": "Al preguntársele sobre la continua escasez ante la creciente necesidad de servicios de salud en Luzón Central y partes de Visayas, Diosdado respondió: “Sin comentarios”.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/b5ec6750787ac29c50b261200be656fa.png"
+        }
+      },
+      "vp-diosdado-2002": {
+        ".": {
+          "title": "La vicepresidenta Diosdado sobre el aumento de su aprobación: Solo sirvo al pueblo",
+          "description": "El subsecretario de la OVP, Garci Gloria, cita las recientes “preocupaciones de salud” de la vicepresidenta y asegura al público que la vicepresidenta Diosdado goza de buena salud.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/3bb2f5eae30bc94ad3facbc6e468a640.png"
+        }
+      },
+      "world-economy-8343": {
+        ".": {
+          "title": "La economía mundial aún no muestra señales de recuperación, según el UC DESA",
+          "description": "La economía mundial aún no muestra señales de recuperación tras el desastroso impacto de la Sentencia, según un informe publicado el lunes por el Departamento de Asuntos Económicos y Sociales de las Naciones Unidas (UC DESA), que cita indicadores de actividad empresarial y empleo global que apenas se han movido desde el colapso de febrero de 2014.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/a21ef56e4cf88ec5870a3866ed593f84.png"
+        }
+      }
+    },
+    "news": {
+      "de-magiba-9127": {
+        ".": {
+          "title": "DE: Tres de cada cuatro edificios escolares necesitan reparaciones",
+          "description": "Una evaluación a nivel nacional revela una preocupante necesidad de reparaciones en aproximadamente el 75% de los edificios escolares del país, desde la primaria hasta la educación superior.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/b9c15c5ea686ded06dbbda4e8c1a0be5.png"
+        }
+      },
+      "govt-evacuation-4090": {
+        ".": {
+          "title": "Continúa la evacuación de empleados del gobierno en edificios gubernamentales antiguos",
+          "description": "Los empleados del gobierno que trabajan en varios edificios gubernamentales históricos, construidos en su mayoría entre principios y mediados del siglo XX, están siendo evacuados desde hoy ante la creciente preocupación por su seguridad estructural.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/d789cea777a1381b934bcd71a5463c49.png"
+        }
+      },
+      "train-shuts-down-9501": {
+        ".": {
+          "title": "El KRT-3 se detiene de nuevo y los pasajeros se ven obligados a caminar sobre las vías",
+          "description": "Todas las estaciones del KRT-3 han sido clausuradas tras un incidente que actualmente investigan los funcionarios e ingenieros de la línea de tránsito rápido.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/367ce0f317184415f5beb96a64700b19.png"
+        }
+      }
+    }
+  },
+  "mindsalike.com.ph": {
+    ".": {
+      "title": "",
+      "description": ""
+    },
+    "ruling-hoax": {
+      ".": {
+        "title": "La Sentencia es un engaño",
+        "description": "¿No me crees? Aquí están los hechos.",
+        "scene": "ui/screens/Web/MindsAlike/Post.tscn",
+        "display": "assets/media/7454c80cb50e94ad682d24ea684b8864.png"
+      }
+    }
+  },
+  "landimu.com.ph": {
+    "properties": {
+      "fc5pct6nmnm": {
+        ".": {
+          "title": "Landimu",
+          "description": "Landimu",
+          "scene": "ui/screens/Web/Landimu/Listing.tscn"
+        }
+      },
+      "4madf0dcdz": {
+        ".": {
+          "title": "Landimu",
+          "description": "Landimu",
+          "scene": "ui/screens/Web/Landimu/Listing.tscn"
+        }
+      },
+      "jl175x4k2sl": {
+        ".": {
+          "title": "Landimu",
+          "description": "Landimu",
+          "scene": "ui/screens/Web/Landimu/Listing.tscn"
+        }
+      }
+    }
+  }
+}

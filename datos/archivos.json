@@ -1,0 +1,14 @@
+{
+ "assets/databases/cc_es.json": "9288bf1317561a4d7589ae0fce3a21af88f8c1ad",
+ "assets/databases/characters_es.json": "1f337e7dfa57577f1065c6cd66bc805d1f926741",
+ "assets/databases/email_es.json": "988d57146e0ec2a8973e6d588da2e183c7d12d8e",
+ "assets/databases/fb_es.json": "2dd506ac3b6f98bbea5b1576dd8210877c5202ef",
+ "assets/databases/geddit_es.json": "bbf1508a43f9fd2d1fee03f9ef58fd39cbc1dcbd",
+ "assets/databases/landimu_es.json": "9735dd75c467bb26875eab25b15f59b19a435eac",
+ "assets/databases/matchy_es.json": "db8dad6f094ddcf0fee124900949a28a681b5af2",
+ "assets/databases/minds_alike_es.json": "46dc922a032fe29017c57d2f600d486fb4dc38c3",
+ "assets/databases/text_es.json": "d8804a1335e26fad6571ac7d169e4a3aa41e0860",
+ "assets/databases/the_liamson_times_es.json": "ab038b62739ddd26fdc821fcc6672388ae0a4816",
+ "assets/databases/web_es.json": "d7355a34a0cf658dd226ffe9dad1d80d5f8a55b3",
+ "assets/locales/text.es.translation": "799680325f7ecdd6db31c37649b6b7020ce7fd6c"
+}

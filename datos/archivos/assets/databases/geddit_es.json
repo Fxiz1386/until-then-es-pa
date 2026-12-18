@@ -1,0 +1,122 @@
+{
+  "posts": {
+    "8k68gksm": {
+      "subgeddit": "AskGeddit",
+      "title": "¿Es normal tener déjà vu muy fuertes y que duren mucho?",
+      "message": "El déjà vu no es nada nuevo para mí, pero últimamente son más intensos y duran hasta 20 segundos. Casi siento que me va a dar un ataque de pánico, como que ya no le encuentro sentido a nada. ¿Alguien se ha sentido así? ¿Alguien tiene alguna explicación?",
+      "username": "BoyaTheDemon",
+      "unix_time": 1415689025,
+      "up_vote": 73,
+      "replies": {
+        "reply_to_post_1_1": {
+          "username": "amongoose61518",
+          "message": "Creo que lo que describes se llama déjà vécu. Me enteré porque me pasó hace poco. Es como estar seguro de que ya viviste una secuencia completa de eventos. Hasta pude predecir por completo lo que iba a pasar durante esos treinta segundos más o menos.",
+          "unix_time": 1415692985,
+          "up_vote": 10,
+          "replies": {
+            "reply_to_post_1_1_1": {
+              "username": "BoyaTheDemon",
+              "message": "Sí, me asustó un montón. Todavía trato de entenderlo. Voy a ir al doctor, a ver si me hacen un chequeo por un trastorno de ansiedad.",
+              "up_vote": 2,
+              "unix_time": 1415696580,
+              "replies": {
+                "reply_to_post_1_1_1_1": {
+                  "username": "mechatentacles",
+                  "message": "¿Puedes contarnos qué opina tu doctor? A mí también me preocupa que pueda ser una forma de ansiedad u otro trastorno.",
+                  "unix_time": 1416542580
+                }
+              }
+            },
+            "reply_to_post_1_1_2": {
+              "username": "HiImNewHere323232",
+              "message": "Qué locura. Yo he tenido déjà vu, pero nada a ese nivel. ¿Podría ser un síntoma de paranoia?",
+              "unix_time": 1415768580,
+              "up_vote": 2,
+              "replies": {
+                "reply_to_post_1_1_2_1": {
+                  "username": "BoyaTheDemon",
+                  "message": "¿Mi déjà vu me causa paranoia o mi paranoia me causa déjà vu??",
+                  "unix_time": 1415858580,
+                  "up_vote": 4
+                }
+              }
+            }
+          }
+        },
+        "reply_to_post_1_3": {
+          "username": "koalasj789",
+          "message": "¿Has oído hablar de los falsos recuerdos? Quizás te interese. Hace poco me reuní con una amiga y estaba feliz porque, con mi horario tan ocupado, llevábamos dos semanas sin vernos. Yo, en cambio, estaba totalmente convencida de que nos habíamos topado hace unos cinco días. Hasta me acuerdo de la ropa que andábamos y de pedazos de la conversación. Ella no recuerda ese encuentro para nada.\n\nBusqué la posibilidad de que fueran falsos recuerdos y creo que podría estar atribuyendo mal algunos encuentros anteriores por lo estresada y aislada que me he sentido por el trabajo. ¿Has pasado por algún tipo de estrés que pueda haber afectado tu memoria?\n\nTL;DR: a veces, si estamos bajo estrés, recordamos mal las cosas. ¿Podría ser eso?",
+          "unix_time": 1415851380,
+          "up_vote": 7,
+          "replies": {
+            "reply_to_post_1_3_1": {
+              "username": "BoyaTheDemon",
+              "message": "La vida en casa no ha sido nada fácil, así que puedo decir que he estado angustiado. ¿Podría haber algún trastorno o condición médica de fondo?",
+              "unix_time": 1416024180,
+              "replies": {
+                "reply_to_post_1_3_1_1": {
+                  "username": "koalasj789",
+                  "unix_time": 1416031380,
+                  "message": "¿Quizás golpes en la cabeza? Se sabe que causan confabulación, un síntoma de un trastorno de la memoria que afecta el razonamiento superior. Creo que un trauma psicológico también podría influir. Los falsos recuerdos son comunes en personas con diagnóstico de TEPT. No digo que lo tengas, pero quizás algo que te afectó mentalmente lo desencadenó."
+                }
+              }
+            }
+          }
+        },
+        "reply_to_post_1_4": {
+          "username": "s4b40k",
+          "unix_time": 1416445380,
+          "message": "He estado investigando el déjà vécu y es más común de lo que pensava. Al parecer, es alarmantemente fácil formar falsos recuerdos por lo complejo y susceptible a factores externos que es nuestro cerebro.",
+          "up_vote": 4,
+          "replies": {
+            "reply_to_post_1_4_1": {
+              "username": "spellcheckbot",
+              "unix_time": 1416445480,
+              "message": "¡Escribiste mal \"pensava\"! Se escribe \"pensaba\".",
+              "replies": {
+                "reply_to_post_1_4_1_1": {
+                  "username": "s4b40k",
+                  "unix_time": 1416445580,
+                  "message": "Gracias, spellcheckbot."
+                },
+                "reply_to_post_1_4_1_2": {
+                  "username": "semickolon",
+                  "unix_time": 1416531780,
+                  "message": "¿Cómo eskribiste déjà vécu y todas esas palabras difíciles pero eskribiste mal pensaba?",
+                  "replies": {
+                    "reply_to_post_1_4_1_2_1": {
+                      "username": "spellcheckbot",
+                      "unix_time": 1416542580,
+                      "message": "¡Escribiste mal \"eskribiste\"! Se escribe \"escribiste\".",
+                      "up_vote": 999
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "reply_to_post_1_5": {
+          "username": "YAEA_12",
+          "unix_time": 1415851380,
+          "message": "Yo también lo he sentido. Lo que más me molesta es lo segura que estoy de que algo ya pasó antes. Me hace cuestionar todo lo que sé y desconfiar de la gente a mi alrededor.",
+          "up_vote": 3,
+          "replies": {
+            "reply_to_post_1_5_1": {
+              "username": "BoyaTheDemon",
+              "unix_time": 1416031380,
+              "message": "En mi caso, creo que pudo ser una manifestación de mis inseguridades de siempre. ¿Será que nuestro cerebro crea estos escenarios falsos para \"blindarnos\" o \"protegernos\"? Quizás el razonamiento lógico nos lo han ganado estos miedos irracionales.",
+              "replies": {
+                "reply_to_post_1_5_1_1": {
+                  "username": "YAEA_12",
+                  "unix_time": 1416031480,
+                  "message": "Creo que tiene sentido. Es un patrón que ya hemos observado antes, de todos modos."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
