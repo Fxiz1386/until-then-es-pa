@@ -13,7 +13,7 @@ El repo no incluye archivos del juego. El instalador modifica tu propia copia y 
 Necesitas Python 3 (viene con casi todas las distros).
 
 ```sh
-git clone <url-de-este-repo>
+git clone https://github.com/Fxiz1386/until-then-es-pa.git
 cd until-then-es-pa
 python3 instalar.py
 ```
